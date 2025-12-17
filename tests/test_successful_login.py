@@ -5,9 +5,8 @@ from utils import config
 
 def test_successful_login(setup):
     driver = setup
-    login = LoginPage(driver)
+    successful_login = LoginPage(driver)
     home = HomePage(driver)
-
-    login.login(config.VALID_USER,config.VALID_PASSWORD)
+    successful_login.login(config.VALID_USER,config.VALID_PASS)
     assert home.wait_for_element(home.PROFILE_PIC)
 
